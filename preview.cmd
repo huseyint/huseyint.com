@@ -1,2 +1,2 @@
 chcp 65001
-jekyll serve --watch
+bundle exec jekyll serve --watch

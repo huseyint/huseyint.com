@@ -31,12 +31,10 @@ disqus_show_comment_count: true
 #
 # Jekyll Settings
 #
-markdown: redcarpet
-pygments: true
+markdown: kramdown
+highlighter: rouge
 include: [".well-known"]
 permalink: /archive/:year/:month/:day/:title/
-redcarpet:
-    extensions: ["hard_wrap", "no_intra_emphasis", "fenced_code_blocks", "autolink", "strikethrough", "superscript", "with_toc_data"]
 paginate: 5
 paginate_path: "page/:num"
 category_dir: categories
