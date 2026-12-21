@@ -18,7 +18,7 @@ I studied computer engineering at Marmara University from 2003 to 2007. A summer
 
 ## From Netsparker to Invicti
 
-I joined Netsparker in 2011 as a .NET developer. There were only five or six of us then. I worked on our web application security scanner. One of the [changes I wrote about in 2013](https://www.invicti.com/blog/docs-and-faqs/netsparker-3-1-4-released-download) let people edit a scan policy right where they selected it, saving them a trip to a separate settings window.
+I joined Netsparker in 2011 as a .NET developer. There were only five or six of us then. I worked on our web application security scanner.
 
 As the company grew, I moved into product management. At Invicti, I served as [Director of Product Management](https://www.builtinaustin.com/articles/were-just-getting-started), working with customers and engineers to decide what to build next. Today, as Principal Software Architect, I focus on how we build those tools.
 
