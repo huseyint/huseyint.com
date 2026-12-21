@@ -3,6 +3,8 @@ title: How to convert a .NET string to a Stream
 author: Hüseyin Tüfekçilerli
 date: 2013-12-29
 layout: post
+featured: true
+lang: en
 permalink: /2013/12/How-to-convert-a-.NET-string-to-a-Stream/
 comments: true
 categories:

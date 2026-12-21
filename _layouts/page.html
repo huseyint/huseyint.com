@@ -1,16 +1,12 @@
 ---
 layout: default
 ---
-
-<article class="page">
-    {% if page.title %}
-    <h1 class="title">{% if site.titlecase %}{{ page.title | titlecase }}{% else %}{{ page.title }}{% endif %}</h1>
-    {% endif %}
-    <div class="entry-content">{{ content }}</div>
+<article class="reading">
+  <header class="page-heading">
+    {% if page.portrait %}<img src="{{ page.portrait }}" width="108" height="108" alt="{{ site.author }}">{% endif %}
+    <h1>{{ page.title }}<span>.</span></h1>
+  </header>
+  <div class="entry-content">{{ content }}</div>
+  {% if page.portrait %}{% include social.html %}{% endif %}
 </article>
-{% if site.disqus_short_name and page.comments == true %}
-<section id="comment">
-    <h1 class="title">Comments</h1>
-    <div id="disqus_thread" aria-live="polite">{% include post/disqus_thread.html %}</div>
-</section>
-{% endif %}
+{% include disqus.html %}

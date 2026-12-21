@@ -1,7 +1,7 @@
+{% assign entry = include.entry %}
+{% assign minutes = entry.content | strip_html | number_of_words | plus: 199 | divided_by: 200 %}
 <div class="meta">
-	<span class="date">{% include post/date.html %}{{ time }}</span>
-	<span class="tags">{% include post/categories.html %}</span>
-	{% if site.disqus_short_name and site.disqus_show_comment_count == true %}
-		{% include post/comments_link.html %}
-	{% endif %}
+  <time datetime="{{ entry.date | date_to_xmlschema }}" itemprop="datePublished">{{ entry.date | date: "%b %-d, %Y" }}</time>
+  <span>{% if entry.categories.first == 'Nontechnical' %}Travel{% else %}{{ entry.categories | join: ', ' }}{% endif %}</span>
+  <span>{{ minutes }} min read</span>
 </div>

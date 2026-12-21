@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 1200" preserveAspectRatio="none">
+  <defs>
+    <path id="wave" d="M-90 -40 C-105 140 215 90 250 310 S-50 585 25 795 S240 1035 165 1260" />
+    <g id="band">
+      <use href="#wave"/>
+      <use href="#wave" transform="translate(18 9)"/>
+      <use href="#wave" transform="translate(36 18)"/>
+      <use href="#wave" transform="translate(54 27)"/>
+      <use href="#wave" transform="translate(72 36)"/>
+    </g>
+  </defs>
+  <g fill="none" stroke="#679ef4" stroke-width="1.25">
+    <use href="#band" transform="translate(-180 -90)"/>
+    <use href="#band" transform="translate(-90 -45)"/>
+    <use href="#band"/>
+    <use href="#band" transform="translate(90 45)"/>
+    <use href="#band" transform="translate(180 90)"/>
+  </g>
+</svg>

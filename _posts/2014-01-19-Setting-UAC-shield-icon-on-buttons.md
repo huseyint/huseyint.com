@@ -3,6 +3,8 @@ title: Setting UAC shield icon on buttons
 author: Hüseyin Tüfekçilerli
 date: 2014-01-19
 layout: post
+featured: true
+lang: en
 permalink: /2014/01/Setting-UAC-shield-icon-on-buttons/
 comments: true
 categories:

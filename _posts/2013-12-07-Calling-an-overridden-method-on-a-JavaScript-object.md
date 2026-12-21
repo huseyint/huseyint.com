@@ -3,6 +3,8 @@ title: Calling an overridden method on a JavaScript object
 author: Hüseyin Tüfekçilerli
 date: 2013-12-07
 layout: post
+featured: true
+lang: en
 permalink: /2013/12/Calling-an-overridden-function-on-a-JavaScript-object/
 comments: true
 categories:

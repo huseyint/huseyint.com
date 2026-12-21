@@ -1,15 +1,19 @@
 ---
 layout: default
-single: true
 ---
-
-<article class="post" itemscope itemtype="http://schema.org/BlogPosting">{% include article.html %}</article>
-{% unless page.sharing == false %}
-	{% include post/sharing.html %}
-{% endunless %}
-{% if site.disqus_short_name and page.comments == true %}
-<section id="comment">
-    <h1 class="title">Comments</h1>
-    <div id="disqus_thread" aria-live="polite">{% include post/disqus_thread.html %}</div>
-</section>
-{% endif %}
+<article class="reading" itemscope itemtype="https://schema.org/BlogPosting">
+  <header>
+    <a href="/archive/" class="action">← Archive</a>
+    <h1 lang="{{ page.lang | default: 'tr' }}" itemprop="name">{{ page.title }}</h1>
+    <meta itemprop="author" content="{{ site.author }}">
+    {% include post/meta.html entry=page %}
+  </header>
+  <div class="entry-content" lang="{{ page.lang | default: 'tr' }}" itemprop="articleBody">{{ content | replace: 'src="http://huseyint.com/', 'src="/' }}</div>
+  <nav class="pagination" aria-label="Article links">
+    <a href="/archive/">← All posts</a>
+    {% unless page.sharing == false %}
+      <a href="https://twitter.com/intent/tweet?url={{ page.url | prepend: site.url | url_encode }}&amp;text={{ page.title | url_encode }}">Share on X ↗</a>
+    {% endunless %}
+  </nav>
+</article>
+{% include disqus.html %}

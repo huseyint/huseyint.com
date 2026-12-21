@@ -3,6 +3,8 @@ title: Have your JSON TreeView and unit test it too
 author: Hüseyin Tüfekçilerli
 date: 2013-12-23
 layout: post
+featured: true
+lang: en
 permalink: /2013/12/Have-your-JSON-TreeView-and-unit-test-it-too/
 comments: true
 categories:

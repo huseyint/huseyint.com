@@ -3,6 +3,7 @@ title: Bisiklet ile Selanik ve Atina yolculuğu
 author: Hüseyin Tüfekçilerli
 date: 2014-10-11
 layout: post
+lang: tr
 permalink: /2014/10/Bisiklet-ile-Selanik-ve-Atina-yolculugu/
 comments: true
 categories:

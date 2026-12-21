@@ -1,20 +1,62 @@
 ---
 layout: default
 ---
-
-{% assign index = true %}
-<div itemscope itemtype="http://schema.org/Blog">
-{% for post in paginator.posts %}
-{% assign content = post.content %}
-    <article class="post" itemprop="blogPost" itemscope itemtype="http://schema.org/BlogPosting">{% include article.html %}</article>
-{% endfor %}
-</div>
-<nav id="pagenavi">
-    {% if paginator.previous_page %}
-        <a href="{{ paginator.previous_page_path | prepend: site.baseurl | replace: '//', '/' | replace: 'index.html', '' }}" class="prev">Prev</a>
-    {% endif %}
-    {% if paginator.next_page %}
-        <a href="{{ paginator.next_page_path | prepend: site.baseurl | replace: '//', '/' }}" class="next">Next</a>
-    {% endif %}
-    <div class="center"><a href="{{ root_url }}/archive">Archive</a></div>
+{% if paginator.page == 1 %}
+<section class="intro">
+  <div class="profile">
+    <img src="/img/portrait.jpg" width="96" height="96" alt="">
+    <div>
+      <h1>{{ site.title }}</h1>
+      <p>Principal Software Architect <span>at Invicti Security</span></p>
+    </div>
+  </div>
+  <p class="tagline">I build tools for developers and write about the problems I solve along the way.</p>
+  {% include social.html %}
+</section>
+{% else %}
+<h1 class="page-title">Writing</h1>
+{% endif %}
+<section itemscope itemtype="https://schema.org/Blog">
+  <header class="section-head">
+    <h2>{% if paginator.page == 1 %}Selected writing{% else %}Page {{ paginator.page }}{% endif %}</h2>
+    <a class="action" href="/archive/">All posts →</a>
+  </header>
+  {% assign entries = paginator.posts %}
+  {% if paginator.page == 1 %}{% assign entries = site.posts | where: 'featured', true %}{% endif %}
+  {% for post in entries %}
+    <article itemprop="blogPost" itemscope itemtype="https://schema.org/BlogPosting">
+      <a class="story" itemprop="url" href="{{ post.url }}">
+        <h3 lang="{{ post.lang | default: 'tr' }}" itemprop="name">{{ post.title }}</h3>
+        <time itemprop="datePublished" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+      </a>
+    </article>
+  {% endfor %}
+</section>
+{% if paginator.page == 1 %}
+<section class="highlights">
+  <header class="section-head">
+    <h2>Projects</h2>
+    <a class="action" href="/projeler/">All projects →</a>
+  </header>
+  <a class="story" href="/agent-usage/">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V9m5 10V4m6 15v-7m5 7V7"/></svg>
+    <div>
+      <h3>AI Coding Usage</h3>
+      <p>Track Claude Code and Codex usage locally.</p>
+    </div>
+    <span aria-hidden="true">↗</span>
+  </a>
+  <a class="story" href="/FxLibrarian/">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6C9 4 6 4 2 5v14q6-2 10 1 4-3 10-1V5q-6-1-10 1v14"/></svg>
+    <div>
+      <h3>FxLibrarian</h3>
+      <p>Browse .NET Framework documentation.</p>
+    </div>
+    <span aria-hidden="true">↗</span>
+  </a>
+</section>
+{% endif %}
+<nav id="pagenavi" class="pagination" aria-label="Writing pages">
+  {% if paginator.previous_page %}<a rel="prev" href="{{ paginator.previous_page_path }}">← Newer posts</a>{% endif %}
+  {% if paginator.next_page %}<a rel="next" href="{{ paginator.next_page_path }}">Older posts →</a>{% endif %}
 </nav>
