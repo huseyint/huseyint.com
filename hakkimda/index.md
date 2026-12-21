@@ -10,7 +10,7 @@ I’m Hüseyin Tüfekçilerli, a Principal Software Architect at [Invicti Securi
 
 ## Getting started
 
-I was born in Gönen, Türkiye, on October 12, 1985. I went to Ömer Seyfettin Primary School and spent four years at Gönen (İdris Tabak) Anatolian High School. I was way down the waiting list for T.C. Ziraat Bankası Balıkesir Science High School, but I made it in and graduated in 2003.
+I was born in Gönen, Türkiye in 1985. I went to Ömer Seyfettin Primary School and spent four years at Gönen (İdris Tabak) Anatolian High School. I was way down the waiting list for T.C. Ziraat Bankası Balıkesir Science High School, but I made it in and graduated in 2003.
 
 The first computer I used was an IBM Aptiva 486 DX2 back in 1998. I couldn’t get Windows to run, so I started with DOS and QuickBASIC. Then I found a book on Visual Basic 4.0. By the time I got to university, I’d spent years building things for fun.
 
