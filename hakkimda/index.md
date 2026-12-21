@@ -22,7 +22,7 @@ I joined Netsparker in 2011 as a .NET developer. There were only five or six of 
 
 As the company grew, I moved into product management. At Invicti, I served as [Director of Product Management](https://www.builtinaustin.com/articles/were-just-getting-started), working with customers and engineers to decide what to build next. Today, as Principal Software Architect, I focus on how we build those tools.
 
-I’ve worked from home since my first day at Netsparker. After 14 years, I lifted my desk mat and found [a dent where I’d been resting my elbow](https://www.linkedin.com/posts/huseyint_14-y%C4%B1l-bu-foto%C4%9Fraf-evden-%C3%A7al%C4%B1%C5%9Fma-masam%C4%B1n-activity-7370889122086813696-nuq6). By then, the team had grown to more than 300 people.
+I’ve worked from home since I joined Netsparker. In my first 14 years, our team grew to more than 300 people.
 
 {% assign downloads = site.static_files | map: "path" %}
 {% if downloads contains '/cv.pdf' or downloads contains '/cv.docx' %}
