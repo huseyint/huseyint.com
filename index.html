@@ -4,14 +4,12 @@ layout: default
 {% if paginator.page == 1 %}
 <section class="intro">
   <div class="profile">
-    <img src="/img/portrait.jpg" width="96" height="96" alt="">
-    <div>
-      <h1>{{ site.title }}</h1>
-      <p>Principal Software Architect <span>at Invicti Security</span></p>
-    </div>
+    <h1>{{ site.title }}</h1>
+    <p class="role">Principal Software Architect at <span>Invicti Security</span></p>
+    <p class="tagline">I build tools for developers and write about the problems I solve along the way.</p>
+    {% include social.html %}
   </div>
-  <p class="tagline">I build tools for developers and write about the problems I solve along the way.</p>
-  {% include social.html %}
+  <img class="sketch" src="/img/architect.webp" width="1610" height="977" alt="" fetchpriority="high">
 </section>
 {% else %}
 <h1 class="page-title">Writing</h1>
